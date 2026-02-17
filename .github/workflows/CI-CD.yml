@@ -7,6 +7,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - uses: actions/checkout@v3
+    - name: Install Yarn
+      run: npm install -g yarn
     - name: Install dependencies
       run: npx yarn
     - name: Build
